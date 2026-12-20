@@ -1,0 +1,4043 @@
+{
+ "format_version": "chat_v1",
+ "prompt_version": "prompt_v1",
+ "split_rule": "hold out one (scenario, language, phrasing) group per scenario; language = LANGS[g % 3], phrasing = g % 2, g = scenario index",
+ "counts": {
+  "train": 560,
+  "val": 112
+ },
+ "records": {
+  "train-ext-0001": {
+   "split": "val",
+   "scenario": "os_track",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0002": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0003": {
+   "split": "val",
+   "scenario": "os_track",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0004": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0005": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0006": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0007": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0008": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0009": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0010": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0011": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0012": {
+   "split": "train",
+   "scenario": "os_track",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0013": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0014": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0015": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0016": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0017": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0018": {
+   "split": "val",
+   "scenario": "os_find_id",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0019": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0020": {
+   "split": "val",
+   "scenario": "os_find_id",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0021": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0022": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0023": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0024": {
+   "split": "train",
+   "scenario": "os_find_id",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0025": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0026": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0027": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0028": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0029": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0030": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0031": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0032": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0033": {
+   "split": "val",
+   "scenario": "os_recent",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0034": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0035": {
+   "split": "val",
+   "scenario": "os_recent",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0036": {
+   "split": "train",
+   "scenario": "os_recent",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0037": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0038": {
+   "split": "val",
+   "scenario": "os_not_updated",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0039": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0040": {
+   "split": "val",
+   "scenario": "os_not_updated",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0041": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0042": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0043": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0044": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0045": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0046": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0047": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0048": {
+   "split": "train",
+   "scenario": "os_not_updated",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0049": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0050": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0051": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0052": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0053": {
+   "split": "val",
+   "scenario": "os_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0054": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0055": {
+   "split": "val",
+   "scenario": "os_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0056": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0057": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0058": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0059": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0060": {
+   "split": "train",
+   "scenario": "os_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0061": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0062": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0063": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0064": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0065": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0066": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0067": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0068": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0069": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0070": {
+   "split": "val",
+   "scenario": "os_check_for_me",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0071": {
+   "split": "train",
+   "scenario": "os_check_for_me",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0072": {
+   "split": "val",
+   "scenario": "os_check_for_me",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0073": {
+   "split": "val",
+   "scenario": "os_when_arrive",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0074": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0075": {
+   "split": "val",
+   "scenario": "os_when_arrive",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0076": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0077": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0078": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0079": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0080": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0081": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0082": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0083": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0084": {
+   "split": "train",
+   "scenario": "os_when_arrive",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0085": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0086": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0087": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0088": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0089": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0090": {
+   "split": "val",
+   "scenario": "dd_late_days",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0091": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0092": {
+   "split": "val",
+   "scenario": "dd_late_days",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0093": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0094": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0095": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0096": {
+   "split": "train",
+   "scenario": "dd_late_days",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0097": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0098": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0099": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0100": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0101": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0102": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0103": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0104": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0105": {
+   "split": "val",
+   "scenario": "dd_late_city",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0106": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0107": {
+   "split": "val",
+   "scenario": "dd_late_city",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0108": {
+   "split": "train",
+   "scenario": "dd_late_city",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0109": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0110": {
+   "split": "val",
+   "scenario": "dd_working_days",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0111": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0112": {
+   "split": "val",
+   "scenario": "dd_working_days",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0113": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0114": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0115": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0116": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0117": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0118": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0119": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0120": {
+   "split": "train",
+   "scenario": "dd_working_days",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0121": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0122": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0123": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0124": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0125": {
+   "split": "val",
+   "scenario": "dd_long_noisy",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0126": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0127": {
+   "split": "val",
+   "scenario": "dd_long_noisy",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0128": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0129": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0130": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0131": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0132": {
+   "split": "train",
+   "scenario": "dd_long_noisy",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0133": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0134": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0135": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0136": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0137": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0138": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0139": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0140": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0141": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0142": {
+   "split": "val",
+   "scenario": "dd_impatient",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0143": {
+   "split": "train",
+   "scenario": "dd_impatient",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0144": {
+   "split": "val",
+   "scenario": "dd_impatient",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0145": {
+   "split": "val",
+   "scenario": "dd_delay_track",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0146": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0147": {
+   "split": "val",
+   "scenario": "dd_delay_track",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0148": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0149": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0150": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0151": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0152": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0153": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0154": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0155": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0156": {
+   "split": "train",
+   "scenario": "dd_delay_track",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0157": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0158": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0159": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0160": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0161": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0162": {
+   "split": "val",
+   "scenario": "dd_why_slow",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0163": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0164": {
+   "split": "val",
+   "scenario": "dd_why_slow",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0165": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0166": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0167": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0168": {
+   "split": "train",
+   "scenario": "dd_why_slow",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0169": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0170": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0171": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0172": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0173": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0174": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0175": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0176": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0177": {
+   "split": "val",
+   "scenario": "rr_time_returned",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0178": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0179": {
+   "split": "val",
+   "scenario": "rr_time_returned",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0180": {
+   "split": "train",
+   "scenario": "rr_time_returned",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0181": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0182": {
+   "split": "val",
+   "scenario": "rr_cancel_time",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0183": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0184": {
+   "split": "val",
+   "scenario": "rr_cancel_time",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0185": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0186": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0187": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0188": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0189": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0190": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0191": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0192": {
+   "split": "train",
+   "scenario": "rr_cancel_time",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0193": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0194": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0195": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0196": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0197": {
+   "split": "val",
+   "scenario": "rr_not_received_cond",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0198": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0199": {
+   "split": "val",
+   "scenario": "rr_not_received_cond",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0200": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0201": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0202": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0203": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0204": {
+   "split": "train",
+   "scenario": "rr_not_received_cond",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0205": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0206": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0207": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0208": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0209": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0210": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0211": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0212": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0213": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0214": {
+   "split": "val",
+   "scenario": "rr_not_received_confirmed",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0215": {
+   "split": "train",
+   "scenario": "rr_not_received_confirmed",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0216": {
+   "split": "val",
+   "scenario": "rr_not_received_confirmed",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0217": {
+   "split": "val",
+   "scenario": "rr_cod_cancel",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0218": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0219": {
+   "split": "val",
+   "scenario": "rr_cod_cancel",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0220": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0221": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0222": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0223": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0224": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0225": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0226": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0227": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0228": {
+   "split": "train",
+   "scenario": "rr_cod_cancel",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0229": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0230": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0231": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0232": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0233": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0234": {
+   "split": "val",
+   "scenario": "rr_cod_return",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0235": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0236": {
+   "split": "val",
+   "scenario": "rr_cod_return",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0237": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0238": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0239": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0240": {
+   "split": "train",
+   "scenario": "rr_cod_return",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0241": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0242": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0243": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0244": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0245": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0246": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0247": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0248": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0249": {
+   "split": "val",
+   "scenario": "rr_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0250": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0251": {
+   "split": "val",
+   "scenario": "rr_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0252": {
+   "split": "train",
+   "scenario": "rr_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0253": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0254": {
+   "split": "val",
+   "scenario": "re_how",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0255": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0256": {
+   "split": "val",
+   "scenario": "re_how",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0257": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0258": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0259": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0260": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0261": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0262": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0263": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0264": {
+   "split": "train",
+   "scenario": "re_how",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0265": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0266": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0267": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0268": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0269": {
+   "split": "val",
+   "scenario": "re_size",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0270": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0271": {
+   "split": "val",
+   "scenario": "re_size",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0272": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0273": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0274": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0275": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0276": {
+   "split": "train",
+   "scenario": "re_size",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0277": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0278": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0279": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0280": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0281": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0282": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0283": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0284": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0285": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0286": {
+   "split": "val",
+   "scenario": "re_damaged",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0287": {
+   "split": "train",
+   "scenario": "re_damaged",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0288": {
+   "split": "val",
+   "scenario": "re_damaged",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0289": {
+   "split": "val",
+   "scenario": "re_wrong",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0290": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0291": {
+   "split": "val",
+   "scenario": "re_wrong",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0292": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0293": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0294": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0295": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0296": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0297": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0298": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0299": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0300": {
+   "split": "train",
+   "scenario": "re_wrong",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0301": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0302": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0303": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0304": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0305": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0306": {
+   "split": "val",
+   "scenario": "re_not_as_described",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0307": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0308": {
+   "split": "val",
+   "scenario": "re_not_as_described",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0309": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0310": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0311": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0312": {
+   "split": "train",
+   "scenario": "re_not_as_described",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0313": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0314": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0315": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0316": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0317": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0318": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0319": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0320": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0321": {
+   "split": "val",
+   "scenario": "re_change_mind",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0322": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0323": {
+   "split": "val",
+   "scenario": "re_change_mind",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0324": {
+   "split": "train",
+   "scenario": "re_change_mind",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0325": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0326": {
+   "split": "val",
+   "scenario": "re_window_passed",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0327": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0328": {
+   "split": "val",
+   "scenario": "re_window_passed",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0329": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0330": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0331": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0332": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0333": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0334": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0335": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0336": {
+   "split": "train",
+   "scenario": "re_window_passed",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0337": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0338": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0339": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0340": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0341": {
+   "split": "val",
+   "scenario": "pf_retry",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0342": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0343": {
+   "split": "val",
+   "scenario": "pf_retry",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0344": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0345": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0346": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0347": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0348": {
+   "split": "train",
+   "scenario": "pf_retry",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0349": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0350": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0351": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0352": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0353": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0354": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0355": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0356": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0357": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0358": {
+   "split": "val",
+   "scenario": "pf_deducted",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0359": {
+   "split": "train",
+   "scenario": "pf_deducted",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0360": {
+   "split": "val",
+   "scenario": "pf_deducted",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0361": {
+   "split": "val",
+   "scenario": "pf_long_wait",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0362": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0363": {
+   "split": "val",
+   "scenario": "pf_long_wait",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0364": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0365": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0366": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0367": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0368": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0369": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0370": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0371": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0372": {
+   "split": "train",
+   "scenario": "pf_long_wait",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0373": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0374": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0375": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0376": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0377": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0378": {
+   "split": "val",
+   "scenario": "pf_double",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0379": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0380": {
+   "split": "val",
+   "scenario": "pf_double",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0381": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0382": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0383": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0384": {
+   "split": "train",
+   "scenario": "pf_double",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0385": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0386": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0387": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0388": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0389": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0390": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0391": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0392": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0393": {
+   "split": "val",
+   "scenario": "pf_cod_confusion",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0394": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0395": {
+   "split": "val",
+   "scenario": "pf_cod_confusion",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0396": {
+   "split": "train",
+   "scenario": "pf_cod_confusion",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0397": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0398": {
+   "split": "val",
+   "scenario": "pf_app_crash",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0399": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0400": {
+   "split": "val",
+   "scenario": "pf_app_crash",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0401": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0402": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0403": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0404": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0405": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0406": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0407": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0408": {
+   "split": "train",
+   "scenario": "pf_app_crash",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0409": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0410": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0411": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0412": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0413": {
+   "split": "val",
+   "scenario": "pf_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0414": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0415": {
+   "split": "val",
+   "scenario": "pf_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0416": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0417": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0418": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0419": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0420": {
+   "split": "train",
+   "scenario": "pf_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0421": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0422": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0423": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0424": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0425": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0426": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0427": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0428": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0429": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0430": {
+   "split": "val",
+   "scenario": "oc_how",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0431": {
+   "split": "train",
+   "scenario": "oc_how",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0432": {
+   "split": "val",
+   "scenario": "oc_how",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0433": {
+   "split": "val",
+   "scenario": "oc_charge",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0434": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0435": {
+   "split": "val",
+   "scenario": "oc_charge",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0436": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0437": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0438": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0439": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0440": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0441": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0442": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0443": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0444": {
+   "split": "train",
+   "scenario": "oc_charge",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0445": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0446": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0447": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0448": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0449": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0450": {
+   "split": "val",
+   "scenario": "oc_shipped",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0451": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0452": {
+   "split": "val",
+   "scenario": "oc_shipped",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0453": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0454": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0455": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0456": {
+   "split": "train",
+   "scenario": "oc_shipped",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0457": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0458": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0459": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0460": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0461": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0462": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0463": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0464": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0465": {
+   "split": "val",
+   "scenario": "oc_cod",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0466": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0467": {
+   "split": "val",
+   "scenario": "oc_cod",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0468": {
+   "split": "train",
+   "scenario": "oc_cod",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0469": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0470": {
+   "split": "val",
+   "scenario": "oc_prepaid",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0471": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0472": {
+   "split": "val",
+   "scenario": "oc_prepaid",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0473": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0474": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0475": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0476": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0477": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0478": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0479": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0480": {
+   "split": "train",
+   "scenario": "oc_prepaid",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0481": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0482": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0483": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0484": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0485": {
+   "split": "val",
+   "scenario": "oc_cancel_delay",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0486": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0487": {
+   "split": "val",
+   "scenario": "oc_cancel_delay",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0488": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0489": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0490": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0491": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0492": {
+   "split": "train",
+   "scenario": "oc_cancel_delay",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0493": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0494": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0495": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0496": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0497": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0498": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0499": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0500": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0501": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0502": {
+   "split": "val",
+   "scenario": "oc_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0503": {
+   "split": "train",
+   "scenario": "oc_vague",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0504": {
+   "split": "val",
+   "scenario": "oc_vague",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0505": {
+   "split": "val",
+   "scenario": "pi_warranty_item",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0506": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0507": {
+   "split": "val",
+   "scenario": "pi_warranty_item",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0508": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0509": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0510": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0511": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0512": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0513": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0514": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0515": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0516": {
+   "split": "train",
+   "scenario": "pi_warranty_item",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0517": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0518": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0519": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0520": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0521": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0522": {
+   "split": "val",
+   "scenario": "pi_warranty_generic",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0523": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0524": {
+   "split": "val",
+   "scenario": "pi_warranty_generic",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0525": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0526": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0527": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0528": {
+   "split": "train",
+   "scenario": "pi_warranty_generic",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0529": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0530": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0531": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0532": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0533": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0534": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0535": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0536": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0537": {
+   "split": "val",
+   "scenario": "pi_price",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0538": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0539": {
+   "split": "val",
+   "scenario": "pi_price",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0540": {
+   "split": "train",
+   "scenario": "pi_price",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0541": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0542": {
+   "split": "val",
+   "scenario": "pi_stock",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0543": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0544": {
+   "split": "val",
+   "scenario": "pi_stock",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0545": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0546": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0547": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0548": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0549": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0550": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0551": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0552": {
+   "split": "train",
+   "scenario": "pi_stock",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0553": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0554": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0555": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0556": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0557": {
+   "split": "val",
+   "scenario": "pi_details",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0558": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0559": {
+   "split": "val",
+   "scenario": "pi_details",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0560": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0561": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0562": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0563": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0564": {
+   "split": "train",
+   "scenario": "pi_details",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0565": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0566": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0567": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0568": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0569": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0570": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0571": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0572": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0573": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0574": {
+   "split": "val",
+   "scenario": "pi_variant",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0575": {
+   "split": "train",
+   "scenario": "pi_variant",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0576": {
+   "split": "val",
+   "scenario": "pi_variant",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0577": {
+   "split": "val",
+   "scenario": "pi_recommend",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0578": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0579": {
+   "split": "val",
+   "scenario": "pi_recommend",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0580": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0581": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0582": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0583": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0584": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0585": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0586": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0587": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0588": {
+   "split": "train",
+   "scenario": "pi_recommend",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0589": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0590": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0591": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0592": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0593": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0594": {
+   "split": "val",
+   "scenario": "gs_contact",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0595": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0596": {
+   "split": "val",
+   "scenario": "gs_contact",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0597": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0598": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0599": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0600": {
+   "split": "train",
+   "scenario": "gs_contact",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0601": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0602": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0603": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0604": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0605": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0606": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0607": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0608": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0609": {
+   "split": "val",
+   "scenario": "gs_password",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0610": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0611": {
+   "split": "val",
+   "scenario": "gs_password",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0612": {
+   "split": "train",
+   "scenario": "gs_password",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0613": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0614": {
+   "split": "val",
+   "scenario": "gs_coupon",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0615": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0616": {
+   "split": "val",
+   "scenario": "gs_coupon",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0617": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0618": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0619": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0620": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0621": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0622": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0623": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0624": {
+   "split": "train",
+   "scenario": "gs_coupon",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0625": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0626": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0627": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0628": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0629": {
+   "split": "val",
+   "scenario": "gs_about",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0630": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0631": {
+   "split": "val",
+   "scenario": "gs_about",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0632": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0633": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0634": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0635": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0636": {
+   "split": "train",
+   "scenario": "gs_about",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0637": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0638": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0639": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0640": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0641": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0642": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0643": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0644": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0645": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0646": {
+   "split": "val",
+   "scenario": "gs_payment_methods",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0647": {
+   "split": "train",
+   "scenario": "gs_payment_methods",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0648": {
+   "split": "val",
+   "scenario": "gs_payment_methods",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0649": {
+   "split": "val",
+   "scenario": "gs_hotline",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0650": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0651": {
+   "split": "val",
+   "scenario": "gs_hotline",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0652": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0653": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0654": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0655": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0656": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0657": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0658": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0659": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0660": {
+   "split": "train",
+   "scenario": "gs_hotline",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0661": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0662": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0663": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "bn",
+   "phrasing": 0
+  },
+  "train-ext-0664": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "bn",
+   "phrasing": 1
+  },
+  "train-ext-0665": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0666": {
+   "split": "val",
+   "scenario": "gs_security_dispute",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0667": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "en",
+   "phrasing": 0
+  },
+  "train-ext-0668": {
+   "split": "val",
+   "scenario": "gs_security_dispute",
+   "language": "en",
+   "phrasing": 1
+  },
+  "train-ext-0669": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0670": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "banglish",
+   "phrasing": 1
+  },
+  "train-ext-0671": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "banglish",
+   "phrasing": 0
+  },
+  "train-ext-0672": {
+   "split": "train",
+   "scenario": "gs_security_dispute",
+   "language": "banglish",
+   "phrasing": 1
+  }
+ }
+}

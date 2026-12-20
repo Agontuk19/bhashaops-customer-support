@@ -1,0 +1,19 @@
+{
+ "run_name": "pipeline_v1_test",
+ "adapter": "data/adapters/reply_lora_v1/adapter_epoch2",
+ "extractor_preds": "data/eval/extractor_lora_v1_epoch1_test/predictions_extraction.jsonl",
+ "runtime": {
+  "device": "mps",
+  "dtype": "torch.float16",
+  "torch": "2.16.0",
+  "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "transformers": "5.27.1"
+ },
+ "max_new_response": 768,
+ "batch_size": 4,
+ "test_sha256": {
+  "test_extraction_v1.jsonl": "2fae95aa68296d3a8d400e530455b9fbe7343d8cfbfcad12e9248dbc55dd9229",
+  "test_response_v1.jsonl": "543d93c67a1194d2978f71cca3a573bf8c6ebe50d6ff93f36c12c25ccecdbf3f"
+ },
+ "prompt_version": "prompt_v1"
+}

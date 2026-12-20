@@ -1,0 +1,377 @@
+{"batch": "train:order_status", "scenario": "os_track", "lang": "bn", "reason": "near_duplicate", "similarity": 0.91, "message": "হ্যালো, আমার অর্ডারটা এখন কোথায় আছে, দেখব কীভাবে?"}
+{"batch": "train:order_status", "scenario": "os_track", "lang": "bn", "reason": "near_duplicate", "similarity": 0.94, "message": "ভাই, আমার অর্ডারটা এখন কোথায় আছে, দেখব কীভাবে?"}
+{"batch": "train:order_status", "scenario": "os_track", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "How do I track my order?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "অর্ডার আইডি কোথায় পাব?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "অর্ডার আইডি কোথায় পাব?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "bn", "reason": "near_duplicate", "similarity": 0.85, "message": "আমি অর্ডার নম্বরটা কোথাও খুঁজে পাচ্ছি না, কোথায় দেখব"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "I can't find my order number anywhere. Where is it?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "order number ta kothao khuje pacchi na, kothai dekhbo"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.98, "message": "ordar number ta kothao khuje pacchi na, kothay dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "order number ta kothao khuje pacchi na, kothay dekhbo? plz help."}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.98, "message": "order number ta kothao khuje pacchi na, kothai dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "order number ta kothao khuje pacchi na, kothay dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "hi, order number ta kothao khuje pacchi na, kothay dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "order number ta kothao khuje pacchi na, kothay dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "apu, order number ta kothao khuje pacchi na, kothay dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "order number ta kothao khuje pacchi na, kothay dekhbo?"}
+{"batch": "train:order_status", "scenario": "os_find_id", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "ordar number ta kothao khuje pacchi na, kothay dekhbo??"}
+{"batch": "train:order_status", "scenario": "os_not_updated", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "tracking page e gotokal theke kono update nei. amr order kothai?"}
+{"batch": "train:order_status", "scenario": "os_not_updated", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "hi, order er status onekkhon dhore ekoi dekhay, kono somossha hoyeche ki?"}
+{"batch": "train:order_status", "scenario": "os_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.87, "message": "অর্ডারটার কী খবর?"}
+{"batch": "train:order_status", "scenario": "os_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Any update on my order?"}
+{"batch": "train:order_status", "scenario": "os_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Any update on my order?"}
+{"batch": "train:order_status", "scenario": "os_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "any update on my order?"}
+{"batch": "train:order_status", "scenario": "os_vague", "lang": "en", "reason": "near_duplicate", "similarity": 0.92, "message": "Hi, Any update on my order?"}
+{"batch": "train:order_status", "scenario": "os_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "hi, order er ki khobor"}
+{"batch": "train:order_status", "scenario": "os_check_for_me", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "আপনি কি আমার অর্ডারের স্ট্যাটাসটা দেখে বলতে পারবেন? আমার অর্ডার BB81845739।"}
+{"batch": "train:order_status", "scenario": "os_check_for_me", "lang": "en", "reason": "near_duplicate", "similarity": 0.92, "message": "Could you look up my order and tell me when it will arrive? Order no: BB 10619468"}
+{"batch": "train:order_status", "scenario": "os_check_for_me", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "Could you look up my order and tell me when it will arrive? Order bb53116982."}
+{"batch": "train:order_status", "scenario": "os_check_for_me", "lang": "en", "reason": "near_duplicate", "similarity": 0.92, "message": "Could you look up my order and tell me when it will arrive? Order BB95862565."}
+{"batch": "train:order_status", "scenario": "os_check_for_me", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "apni ki amr order er status dekhe bolte parben?"}
+{"batch": "train:order_status", "scenario": "os_check_for_me", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "apni ki amr order er status dekhe bolte parben? Order ID BB73156869."}
+{"batch": "train:order_status", "scenario": "os_when_arrive", "lang": "en", "reason": "near_duplicate", "similarity": 0.86, "message": "How long does delivery to Dhanmondi usually take?"}
+{"batch": "train:delivery_delay", "scenario": "dd_late_city", "lang": "en", "reason": "near_duplicate", "similarity": 0.89, "message": "Hi there, Im in Khulna and my order hasnt been delivered after 3 days. Why the delay? My order ID is bb65797836."}
+{"batch": "train:delivery_delay", "scenario": "dd_working_days", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "ordar dewar 8 working day par hoe geche, ekhono pai nei."}
+{"batch": "train:delivery_delay", "scenario": "dd_delay_track", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "৬ দিনেও ডেলিভারি পাইনি। তাছাড়া স্ট্যাটাস কোথায় দেখব? (BB-21479617)"}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "bn", "reason": "near_duplicate", "similarity": 0.95, "message": "ভাই, ডেলিভারির স্বাভাবিক সময় কত? আমারটা ধীর মনে হচ্ছে।"}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "en", "reason": "near_duplicate", "similarity": 0.88, "message": "Hi, Why is delivery taking so long? How many days should it normally take? Need help asap."}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "hi there, what's the normal delivery time? mine seems slow."}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "vai, delivery eto deri hocche keno? shadharonoto koto din lagar kotha?"}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "delivery eto deri hocche kno? shadharonoto koto din lagar kotha? dhonnobad."}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "hi, delivery eto deri hocche keno? shadharonoto koto din lagar kotha?"}
+{"batch": "train:delivery_delay", "scenario": "dd_why_slow", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "delivery eto deri hocche keno? shadharonoto koto din lagar kotha? dhonnobad."}
+{"batch": "train:refund_request", "scenario": "rr_time_returned", "lang": "en", "reason": "near_duplicate", "similarity": 0.92, "message": "How long does a refund take after a return?"}
+{"batch": "train:refund_request", "scenario": "rr_time_returned", "lang": "en", "reason": "near_duplicate", "similarity": 0.92, "message": "How long does a refund take after a return?"}
+{"batch": "train:refund_request", "scenario": "rr_time_returned", "lang": "en", "reason": "near_duplicate", "similarity": 0.92, "message": "How long does a refund take after a return?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "অর্ডার ক্যানসেল করেছি, পেমেন্ট করেছিলাম বিকাশ দিয়ে। টাকা কবে ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "en", "reason": "near_duplicate", "similarity": 0.95, "message": "i cancelled my order and paid with debit card. when will the money come back?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "en", "reason": "near_duplicate", "similarity": 0.86, "message": "Hi, I cancelled my order and paid with bkash. When will the money come back?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "en", "reason": "near_duplicate", "similarity": 0.85, "message": "Excuse me, I cancelled my order and paid with card. When will the money come back?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "assalamu alaikum, bkash diye payment kora ordar cancel korechi, refund pete koto din lagbe?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "nagad diye payment kora order cancel korechi, refund pete koto din lagbe?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "card diye payment kora order cancel korechi, refund pete koto din lagbe"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "bKash diye payment kora ordar cancel korechi, refund pete koto din lagbe?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "nagad diye payment kora order cancel korechi, refund pete koto din lagbe"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "apu, card diye payment kora ordar cancel korechi, refund pete koto din lagbe?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "bkash diye payment kora ordar cancel korechi, refund pete koto din lagbe??"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "nagad diye payment kora ordar cancel korechi, refund pete koto din lagbe?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "bkash diye payment kora ordar cancel korechi, refund pete koto din lagbe?"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "apu, card diye payment kora order cancel korechi, refund pete koto din lagbe"}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "nagad diye payment kora ordar cancel korechi, refund pete koto din lagbe? dhonnobad."}
+{"batch": "train:refund_request", "scenario": "rr_cancel_time", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "nagad diye payment kora order cancel korechi, refund pete koto din lagbe? thanks."}
+{"batch": "train:refund_request", "scenario": "rr_not_received_confirmed", "lang": "en", "reason": "near_duplicate", "similarity": 0.93, "message": "My return reached BazarBox over 7 working days ago and the refund hasn't come. Paid by bkash."}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "COD অর্ডার ক্যানসেল করলে কি টাকা ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "bn", "reason": "near_duplicate", "similarity": 0.96, "message": "ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করেছি, টাকা কীভাবে ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "bn", "reason": "near_duplicate", "similarity": 0.96, "message": "ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করেছি, টাকা কীভাবে ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "bn", "reason": "near_duplicate", "similarity": 0.96, "message": "ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করেছি, টাকা কীভাবে ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "bn", "reason": "near_duplicate", "similarity": 0.96, "message": "ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করেছি, টাকা কীভাবে ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "bn", "reason": "near_duplicate", "similarity": 0.95, "message": "হ্যালো, ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করেছি, টাকা কীভাবে ফেরত পাব?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "en", "reason": "near_duplicate", "similarity": 0.96, "message": "Cancelling a cash on delivery order, how do I get my money back?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "en", "reason": "near_duplicate", "similarity": 0.96, "message": "Cancelling a cash on delivery order, how do I get my money back?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "cash on delivery order cancel korechi, taka kivabe ferot pabo?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_cancel", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "assalamu alaikum, cash on delivery order cancel korechi, taka kivabe ferot pabo"}
+{"batch": "train:refund_request", "scenario": "rr_cod_return", "lang": "en", "reason": "near_duplicate", "similarity": 0.85, "message": "paid cash on delivery and then returned the item. how will i get my money back? order bb 88694783."}
+{"batch": "train:refund_request", "scenario": "rr_cod_return", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "assalamu alaikum, cod ordar return korechi. cash e tk diyechilam, refund kibhabe pabo?"}
+{"batch": "train:refund_request", "scenario": "rr_cod_return", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "cash on delivery te niyechilam, product ferot diyechi. tk kivabe fert pabo? ordar no bb82266262"}
+{"batch": "train:refund_request", "scenario": "rr_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "refund chai"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "একটা পণ্য রিটার্ন করতে চাই, কীভাবে করব?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "How do I return an item?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "How do I return an item?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "how do i return an item?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "I want to return a product. What do I do?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "return korar niyom ki?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "vai, return korar niyom ki?"}
+{"batch": "train:return_exchange", "scenario": "re_how", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apu, return korar niyom ki?"}
+{"batch": "train:return_exchange", "scenario": "re_size", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "The T-shirt I got is too small. Can I exchange it for a bigger size?"}
+{"batch": "train:return_exchange", "scenario": "re_size", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "shirt ta choto hoise. boro size e exchange kora jabe?"}
+{"batch": "train:return_exchange", "scenario": "re_wrong", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "assalamu alaikum, ordar korechilam ek jinis, ashche shompurno onno product. ordar id bb-55443119."}
+{"batch": "train:return_exchange", "scenario": "re_wrong", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "hi, ordar korechilam ek jinis, ashche shompurno onno product."}
+{"batch": "train:return_exchange", "scenario": "re_wrong", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "hi, ordar korechilam ek jinis, ashche shompurno onno product."}
+{"batch": "train:return_exchange", "scenario": "re_not_as_described", "lang": "en", "reason": "near_duplicate", "similarity": 0.86, "message": "Hello, The saree doesn't match the description on the product page."}
+{"batch": "train:return_exchange", "scenario": "re_not_as_described", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "blender ta listing er moto na. ferot deya jabe"}
+{"batch": "train:return_exchange", "scenario": "re_not_as_described", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "hi, bag ta listing er moto na. fert deya jabe?"}
+{"batch": "train:return_exchange", "scenario": "re_not_as_described", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.89, "message": "t-shirt ta listing er moto na. ferot deya jabe?"}
+{"batch": "train:return_exchange", "scenario": "re_change_mind", "lang": "en", "reason": "near_duplicate", "similarity": 0.94, "message": "Got the blender yesterday but changed my mind. Is a return possible?"}
+{"batch": "train:return_exchange", "scenario": "re_change_mind", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "Hello, Got the earphones yesterday but changed my mind. Is a return possible?"}
+{"batch": "train:return_exchange", "scenario": "re_change_mind", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "Got the phone cover yesterday but changed my mind. Is a return possible?"}
+{"batch": "train:payment_failure", "scenario": "pf_retry", "lang": "bn", "reason": "near_duplicate", "similarity": 0.91, "message": "পেমেন্ট ফেইল হয়ে গেছে, এখন কী করব?"}
+{"batch": "train:payment_failure", "scenario": "pf_retry", "lang": "en", "reason": "near_duplicate", "similarity": 0.86, "message": "My payment failed at checkout. What should I do? Paid by Nagad."}
+{"batch": "train:payment_failure", "scenario": "pf_retry", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "payment hoi nai. abar try kora jabe?"}
+{"batch": "train:payment_failure", "scenario": "pf_deducted", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "bkash charged me 1200 tk but i don't see any order."}
+{"batch": "train:payment_failure", "scenario": "pf_deducted", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "hi, card theke taka kete nise (1450 tk) kintu kono order create hoy nai. ekhon ki korbo??"}
+{"batch": "train:payment_failure", "scenario": "pf_deducted", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "card theke taka kete nise (2400 tk) kintu kono order create hoi nei. ekhon ki korbo? plz help."}
+{"batch": "train:payment_failure", "scenario": "pf_deducted", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "vai, bKash theke tk kete nise kintu kono ordar create hoi nei. ekhon ki korbo?"}
+{"batch": "train:payment_failure", "scenario": "pf_deducted", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "vai, card theke tk kete nise (750 tk) kintu kono ordar create hoy nei. ekhon ki korbo? dhonnobad."}
+{"batch": "train:payment_failure", "scenario": "pf_deducted", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "nagad theke tk kete nise kintu kono ordar create hoy nai. ekhon ki korbo??"}
+{"batch": "train:payment_failure", "scenario": "pf_long_wait", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "নগদ থেকে টাকা কেটে নিয়েছে ১৪ দিন হয়ে গেল, অর্ডারও নেই, রিফান্ডও নেই!"}
+{"batch": "train:payment_failure", "scenario": "pf_long_wait", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "Hello, Money gone from Nagad 17 days back (2,400 taka), no order, no reversal. Help!"}
+{"batch": "train:payment_failure", "scenario": "pf_long_wait", "lang": "en", "reason": "near_duplicate", "similarity": 0.86, "message": "Money gone from nagad 13 days back, no order, no reversal. Help!"}
+{"batch": "train:payment_failure", "scenario": "pf_long_wait", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "Money gone from bkash 13 days back (590 tk), no order, no reversal. Help!"}
+{"batch": "train:payment_failure", "scenario": "pf_double", "lang": "bn", "reason": "near_duplicate", "similarity": 0.91, "message": "একই অর্ডারের জন্য দুইবার টাকা কেটেছে। অর্ডার আইডি BB78810458।"}
+{"batch": "train:payment_failure", "scenario": "pf_cod_confusion", "lang": "en", "reason": "near_duplicate", "similarity": 0.95, "message": "Hi, My COD order shows payment failed. Why?"}
+{"batch": "train:payment_failure", "scenario": "pf_cod_confusion", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "apu, COD order e payment failed dekhacche keno?"}
+{"batch": "train:payment_failure", "scenario": "pf_cod_confusion", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "cod ordar e payment failed dekhacche keno?"}
+{"batch": "train:payment_failure", "scenario": "pf_cod_confusion", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "COD order e payment failed dekhacche keno?"}
+{"batch": "train:payment_failure", "scenario": "pf_cod_confusion", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "cash on delivery nisi tobuo payment error dekhay"}
+{"batch": "train:payment_failure", "scenario": "pf_cod_confusion", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "cash on delivery nisi tobuo payment error dekhay."}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "বিকাশ থেকে টাকা কেটেছে কিন্তু অর্ডার হয়নি, আর অ্যাপটাও বারবার ক্র্যাশ করছে!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "en", "reason": "near_duplicate", "similarity": 0.88, "message": "Hi there, Payment via debit card went through without an order and the app crashes whenever I open it"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "en", "reason": "near_duplicate", "similarity": 0.88, "message": "Payment via debit card went through (1,450 tk) without an order and the app crashes whenever I open it."}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "en", "reason": "near_duplicate", "similarity": 0.89, "message": "Payment via bKash went through (900 tk) without an order and the app crashes whenever I open it. Please help."}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "en", "reason": "near_duplicate", "similarity": 0.86, "message": "Hello, Payment via nagad went through without an order and the app crashes whenever I open it. Please help."}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "en", "reason": "near_duplicate", "similarity": 0.99, "message": "Payment via bKash went through without an order and the app crashes whenever I open it"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "en", "reason": "near_duplicate", "similarity": 0.95, "message": "Hi there, Payment via bkash went through without an order and the app crashes whenever I open it."}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "card theke tk kete nise kintu ordar hoy nai, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "nagad theke taka kete nise kintu order hoy nai, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "vai, nagad theke taka kete nise (5990 tk) kintu order hoy nai, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "bKash theke taka kete nise (1,450 tk) kintu order hoy nai, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "bKash theke tk kete nise (1,800 tk) kintu ordar hoi nai, ar app ta barbar crash korche"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "nagad theke taka kete nise kintu order hoi nei, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.89, "message": "apu, card theke taka kete nise (750 taka) kintu order hoy nai, ar app ta barbar crash korche"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "nagad theke taka kete nise (4500 taka) kintu order hoy nai, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "nagad theke taka kete nise kintu order hoi nei, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "card theke tk kete nise (1200 tk) kintu ordar hoy nei, ar app ta barbar crash korche!!"}
+{"batch": "train:payment_failure", "scenario": "pf_app_crash", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "nagad diye payment hoise (750 tk) order nei, tar upor app khulle crash kore. dhonnobad."}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.92, "message": "ভাই, পেমেন্টে একটা সমস্যা হয়েছে।"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.89, "message": "শুনুন, পেমেন্টে একটা সমস্যা হয়েছে।"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "পেমেন্টে একটা সমস্যা হয়েছে।"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.88, "message": "পেমেন্টে একটা সমস্যা হয়েছে। ধন্যবাদ"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "পেমেন্টে একটা সমস্যা হয়েছে।"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.88, "message": "হ্যালো, পেমেন্টে একটা সমস্যা হয়েছে।"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "Hello, Something went wrong with the payment"}
+{"batch": "train:payment_failure", "scenario": "pf_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "payment e ekta somossha hoise."}
+{"batch": "train:order_cancellation", "scenario": "oc_how", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "order cancel korbo kibhabe? ordar no #bb65913259"}
+{"batch": "train:order_cancellation", "scenario": "oc_charge", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "Is there a fee for cancelling?"}
+{"batch": "train:order_cancellation", "scenario": "oc_shipped", "lang": "en", "reason": "near_duplicate", "similarity": 0.85, "message": "It says shipped but I don't want it anymore. Cancel? Order bb24809074."}
+{"batch": "train:order_cancellation", "scenario": "oc_shipped", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.98, "message": "order ship hoye geche. ekhono ki cancel kora jabe?"}
+{"batch": "train:order_cancellation", "scenario": "oc_shipped", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "order ship hoye geche. ekhono ki cancel kora jabe? ID: BB48216867"}
+{"batch": "train:order_cancellation", "scenario": "oc_shipped", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "ordar ship hoye geche. ekhon ki cancel kora jabe"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "bn", "reason": "near_duplicate", "similarity": 0.89, "message": "ভুল করে COD অর্ডার দিয়েছি। ক্যানসেল করলে কি কিছু দিতে হবে? (#BB74188324)"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "bn", "reason": "near_duplicate", "similarity": 0.94, "message": "শুনুন, ভুল করে COD অর্ডার দিয়েছি। ক্যানসেল করলে কি কিছু দিতে হবে?"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "bn", "reason": "near_duplicate", "similarity": 0.89, "message": "ভুল করে COD অর্ডার দিয়েছি। ক্যানসেল করলে কি কিছু দিতে হবে? (BB-31438706)"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "ভাই, ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করলে কোনো চার্জ আছে?"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "bn", "reason": "near_duplicate", "similarity": 0.94, "message": "ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করলে কোনো চার্জ আছে?"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "শুনুন, ক্যাশ অন ডেলিভারি অর্ডার ক্যানসেল করলে কোনো চার্জ আছে?"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "en", "reason": "near_duplicate", "similarity": 0.94, "message": "Hello, I placed a COD order by mistake. Will I be charged if I cancel"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "i placed a cod order by mistake. will i be charged if i cancel? order bb-65834398."}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "i placed a cod order by mistake. will i be charged if i cancel?"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "Cancelling a cash on delivery order, is there any charge"}
+{"batch": "train:order_cancellation", "scenario": "oc_cod", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "cash on delivery ordar cancel korle kono charge ache? dhonnobad."}
+{"batch": "train:order_cancellation", "scenario": "oc_prepaid", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "I want to cancel an order I paid for via Nagad. What happens to my money?"}
+{"batch": "train:order_cancellation", "scenario": "oc_prepaid", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "I want to cancel an order I paid for via nagad. What happens to my money?"}
+{"batch": "train:order_cancellation", "scenario": "oc_cancel_delay", "lang": "bn", "reason": "near_duplicate", "similarity": 0.9, "message": "7 দিন হয়ে গেল অর্ডার আসেনি, ক্যানসেল করে টাকা ফেরত দিন। ধন্যবাদ।"}
+{"batch": "train:order_cancellation", "scenario": "oc_cancel_delay", "lang": "bn", "reason": "near_duplicate", "similarity": 0.97, "message": "৮ দিন হয়ে গেল অর্ডার আসেনি, ক্যানসেল করে টাকা ফেরত দিন।"}
+{"batch": "train:order_cancellation", "scenario": "oc_cancel_delay", "lang": "bn", "reason": "near_duplicate", "similarity": 0.9, "message": "৬ দিন হয়ে গেল অর্ডার আসেনি, ক্যানসেল করে টাকা ফেরত দিন। ধন্যবাদ।"}
+{"batch": "train:order_cancellation", "scenario": "oc_cancel_delay", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "hi, my order is 4 days late, just cancel it and refund me. thanks."}
+{"batch": "train:order_cancellation", "scenario": "oc_cancel_delay", "lang": "en", "reason": "near_duplicate", "similarity": 0.89, "message": "hi there, 7 days and no delivery. i want to cancel the order."}
+{"batch": "train:order_cancellation", "scenario": "oc_cancel_delay", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "4 days and no delivery. I want to cancel the order."}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.94, "message": "ক্যানসেল করে দিন প্লিজ একটু সাহায্য করবেন?"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "যা অর্ডার করেছি সেটা ক্যানসেল করতে হবে"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "যা অর্ডার করেছি সেটা ক্যানসেল করতে হবে"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "যা অর্ডার করেছি সেটা ক্যানসেল করতে হবে"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "যা অর্ডার করেছি সেটা ক্যানসেল করতে হবে"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "bn", "reason": "near_duplicate", "similarity": 0.92, "message": "শুনুন, যা অর্ডার করেছি সেটা ক্যানসেল করতে হবে"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Cancel my order pls"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "cancel my order pls"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Cancel my order pls"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Cancel my order pls"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Cancel my order pls"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Cancel my order pls"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "je order korsi seta cancel korte hobe plz help."}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "vai, je ordar korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "hi, je order korsi seta cancel korte hobe thanks."}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "je ordar korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "apu, je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "vai, je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "je ordar korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "apu, je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "je ordar korsi seta cancel korte hobe thanks."}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:order_cancellation", "scenario": "oc_vague", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "je order korsi seta cancel korte hobe"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "হ্যালো, ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 0.94, "message": "শুনুন, ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 0.88, "message": "ভাই, ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়? ধন্যবাদ।"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "হ্যালো, ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "ইলেকট্রনিক্স আইটেমে কত মাসের ওয়ারেন্টি পাওয়া যায়?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Do electronics have a warranty?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "What's the warranty on electronics products?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "What's the warranty on electronics products?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "hi, electronics product e warranty ache? koto din? plz help."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "hi, electronics product e warranty ache? koto din? thanks."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "assalamu alaikum, electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "electronics product e warranty ache? koto din??"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "electronics product e warranty ache? koto din"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "electronics product e warranty ache? koto din? thanks."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "apu, electronics product e warranty ache? koto din"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "electronics product e warranty ache? koto din? plz help."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "assalamu alaikum, electronics product e warranty ache? koto din??"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "electronics product e warranty ache? koto din? thanks."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "electronics product e warranty ache? koto din"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "hi, electronics product e warranty ache? koto din? dhonnobad."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.97, "message": "vai, electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "electronics product e warranty ache? koto din"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "electronics product e warranty ache? koto din"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "assalamu alaikum, electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "electronics product e warranty ache? koto din?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.89, "message": "electronics product e warranty ache? koto din? thanks"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "electronics item e koto mash warranty pawa jay? plz help."}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "electronics item e koto mash warranty pawa jay??"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "apu, electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "vai, electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "electronics item e koto mash warranty pawa jay??"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "electronics item e koto mash warranty pawa jay"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "vai, electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "vai, electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "electronics item e koto mash warranty pawa jay"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "electronics item e koto mash warranty pawa jay? dhonnobad"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "electronics item e koto mash warranty pawa jay?"}
+{"batch": "train:product_inquiry", "scenario": "pi_warranty_generic", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "electronics item e koto mash warranty pawa jay"}
+{"batch": "train:product_inquiry", "scenario": "pi_variant", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "Does the phone cover come in other colors? Is size M available?"}
+{"batch": "train:product_inquiry", "scenario": "pi_recommend", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "ekta bhalo earphone suggest korte parben?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "bn", "reason": "near_duplicate", "similarity": 0.88, "message": "সাপোর্ট টিমের সাথে কীভাবে যোগাযোগ করব? ধন্যবাদ।"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "bn", "reason": "near_duplicate", "similarity": 0.9, "message": "শুনুন, সাপোর্ট টিমের সাথে কীভাবে যোগাযোগ করব?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "সাপোর্ট টিমের সাথে কীভাবে যোগাযোগ করব?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "bn", "reason": "near_duplicate", "similarity": 0.9, "message": "শুনুন, সাপোর্ট টিমের সাথে কীভাবে যোগাযোগ করব?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "সাপোর্ট টিমের সাথে কীভাবে যোগাযোগ করব?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "কাস্টমার সাপোর্টে কোথায় যোগাযোগ করতে হয়?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "Hi there, How can I contact the support team"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 0.89, "message": "Hello, How can I contact the support team?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 0.93, "message": "Hi, How can I contact the support team?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 0.85, "message": "Excuse me, How can I contact the support team?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Where do I reach customer support?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 0.94, "message": "Hi, Where do I reach customer support?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Where do I reach customer support?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "hi, support team er sathe kibhabe jogajog korbo?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "support team er sathe kibhabe jogajog korbo?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "apu, support team er sathe kibhabe jogajog korbo?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "apu, support team er sathe kivabe jogajog korbo?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "apu, support team er sathe kivabe jogajog korbo? thanks"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "apu, support team er sathe kivabe jogajog korbo?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "support team er sathe kivabe jogajog korbo?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.88, "message": "support team er sathe kivabe jogajog korbo? dhonnobad."}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "customer support e kothay jogajog korte hoy?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "customer support e kothay jogajog korte hoy?"}
+{"batch": "train:general_support", "scenario": "gs_contact", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "vai, customer support e kothay jogajog korte hoy"}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "How do I reset my password?"}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "how do i reset my password?"}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "en", "reason": "near_duplicate", "similarity": 0.87, "message": "how do i reset my password?"}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "login korte parchi na, password bhule gechi. thanks."}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "login korte parchi na, password bhule gechi. plz help"}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "login korte parchi na, password bhule gechi."}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "login korte parchi na, password bhule gechi."}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "login korte parchi na, password bhule gechi."}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.98, "message": "password reset korbo kivabe"}
+{"batch": "train:general_support", "scenario": "gs_password", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "password reset korbo kivabe?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "How do I use a coupon code?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "How do I use a coupon code?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "How do I use a coupon code?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "How do I use a coupon code?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "How do I use a coupon code?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "en", "reason": "near_duplicate", "similarity": 0.98, "message": "how do i use a coupon code"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "coupon code kibhabe use korbo?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.9, "message": "vai, coupon code kivabe use korbo"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "coupon code kivabe use korbo?"}
+{"batch": "train:general_support", "scenario": "gs_coupon", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "coupon code kivabe use korbo?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "BazarBox এ কী কী পাওয়া যায়?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 0.88, "message": "শুনুন, BazarBox এ কী কী পাওয়া যায়"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "BazarBox এ কী কী পাওয়া যায়?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 0.89, "message": "শুনুন, BazarBox এ কী কী পাওয়া যায়?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "আপনি আমাকে কী কী ব্যাপারে সাহায্য করতে পারেন?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "আপনি আমাকে কী কী ব্যাপারে সাহায্য করতে পারেন?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "আপনি আমাকে কী কী ব্যাপারে সাহায্য করতে পারেন?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "আপনি আমাকে কী কী ব্যাপারে সাহায্য করতে পারেন"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "আপনি আমাকে কী কী ব্যাপারে সাহায্য করতে পারেন?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "আপনি আমাকে কী কী ব্যাপারে সাহায্য করতে পারেন?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "What can you help me with?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "What can you help me with?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "en", "reason": "near_duplicate", "similarity": 0.9, "message": "hello, what can you help me with?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "en", "reason": "near_duplicate", "similarity": 0.91, "message": "What can you help me with?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apni amake ki ki bishoye help korte paren"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "vai, apni amake ki ki bishoye help korte paren? thanks."}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "apni amake ki ki bishoye help korte paren?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.99, "message": "apni amake ki ki bishoye help korte paren?"}
+{"batch": "train:general_support", "scenario": "gs_about", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.89, "message": "apni amake ki ki bishoye help korte paren? plz help"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.92, "message": "ভাই, কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.87, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন? ধন্যবাদ।"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.92, "message": "ভাই, কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.92, "message": "ভাই, কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "কোন কোন পেমেন্ট মাধ্যম গ্রহণ করেন?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "bn", "reason": "near_duplicate", "similarity": 0.92, "message": "আসসালামু আলাইকুম, অর্ডারের টাকা কীভাবে দিতে পারব? ধন্যবাদ।"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "How can I pay for my order?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.91, "message": "order er tk kibhabe dite parbo?"}
+{"batch": "train:general_support", "scenario": "gs_payment_methods", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "order er tk kivabe dite parbo?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "কাস্টমার কেয়ারের ফোন নম্বর কত?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 0.9, "message": "শুনুন, কাস্টমার কেয়ারের ফোন নম্বর কত?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "কাস্টমার কেয়ারের ফোন নম্বর কত?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "কাস্টমার কেয়ারের ফোন নম্বর কত?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "আপনাদের হটলাইন নম্বরটা দিন।"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "আপনাদের হটলাইন নম্বরটা দিন।"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "আপনাদের হটলাইন নম্বরটা দিন।"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "bn", "reason": "near_duplicate", "similarity": 0.86, "message": "আপনাদের হটলাইন নম্বরটা দিন।"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Give me your hotline number."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Give me your hotline number."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Give me your hotline number."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "en", "reason": "near_duplicate", "similarity": 1.0, "message": "Give me your hotline number."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "customer care er phone number koto"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "customer care er phone number koto?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.93, "message": "customer care er phone number koto??"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.96, "message": "vai, customer care er phone number koto?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "customer care er phone number koto?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.95, "message": "customer care er phone number koto?"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "hi, apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "vai, apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.98, "message": "apnader hotline number ta den"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "apu, apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.98, "message": "apnader hotline number ta den"}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.92, "message": "vai, apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.94, "message": "hi, apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 1.0, "message": "apnader hotline number ta den."}
+{"batch": "train:general_support", "scenario": "gs_hotline", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.86, "message": "apnader hotline number ta den. plz help."}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "bn", "reason": "near_duplicate", "similarity": 0.94, "message": "হ্যালো, আমি করিনি এমন একটা অর্ডার আমার অ্যাকাউন্টে দেখাচ্ছে, কী করব?"}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "হ্যালো, আমি করিনি এমন একটা অর্ডার আমার অ্যাকাউন্টে দেখাচ্ছে, কী করব"}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "bn", "reason": "near_duplicate", "similarity": 0.99, "message": "আমি করিনি এমন একটা অর্ডার আমার অ্যাকাউন্টে দেখাচ্ছে, কী করব"}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "bn", "reason": "near_duplicate", "similarity": 1.0, "message": "আমি করিনি এমন একটা অর্ডার আমার অ্যাকাউন্টে দেখাচ্ছে, কী করব?"}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "bn", "reason": "near_duplicate", "similarity": 0.93, "message": "শুনুন, একজন সেলার খারাপ ব্যবহার করেছে, তার বিরুদ্ধে অভিযোগ জানাতে চাই।"}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.85, "message": "hi, ekjon seller kharap byabohar korse, tar biruddhe complaint korte cai. plz help."}
+{"batch": "train:general_support", "scenario": "gs_security_dispute", "lang": "banglish", "reason": "near_duplicate", "similarity": 0.87, "message": "ekjon seller kharap byabohar korse, tar biruddhe complaint korte cai"}

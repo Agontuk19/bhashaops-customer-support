@@ -1,0 +1,58 @@
+{
+ "run_name": "extractor_oof_v1",
+ "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "calls": [
+  {
+   "tag": "fold0",
+   "adapter": "/kaggle/working/bhashaops/data/adapters/extractor_fold0_v1/adapter_last",
+   "n": 168,
+   "runtime": {
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "torch": "2.11.0+cu130",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "transformers": "5.27.1"
+   },
+   "prompt_version": "prompt_v1"
+  },
+  {
+   "tag": "fold1",
+   "adapter": "/kaggle/working/bhashaops/data/adapters/extractor_fold1_v1/adapter_last",
+   "n": 168,
+   "runtime": {
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "torch": "2.11.0+cu130",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "transformers": "5.27.1"
+   },
+   "prompt_version": "prompt_v1"
+  },
+  {
+   "tag": "fold2",
+   "adapter": "/kaggle/working/bhashaops/data/adapters/extractor_fold2_v1/adapter_last",
+   "n": 168,
+   "runtime": {
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "torch": "2.11.0+cu130",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "transformers": "5.27.1"
+   },
+   "prompt_version": "prompt_v1"
+  },
+  {
+   "tag": "fold3",
+   "adapter": "/kaggle/working/bhashaops/data/adapters/extractor_fold3_v1/adapter_last",
+   "n": 168,
+   "runtime": {
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "torch": "2.11.0+cu130",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "transformers": "5.27.1"
+   },
+   "prompt_version": "prompt_v1"
+  }
+ ]
+}

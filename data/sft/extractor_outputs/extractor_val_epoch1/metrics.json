@@ -1,0 +1,252 @@
+{
+ "n": 112,
+ "json_valid": 1.0,
+ "schema_valid": 1.0,
+ "language_ok": 1.0,
+ "intent_ok": 0.8661,
+ "entities_ok": 0.9196,
+ "exact_match": 0.7946,
+ "exact_match_ci95": [
+  0.7143,
+  0.8661
+ ],
+ "intent_ok_ci95": [
+  0.8036,
+  0.9286
+ ],
+ "intent_macro_f1": 0.8651,
+ "language_macro_f1": 1.0,
+ "entity_accuracy": {
+  "order_id": 1.0,
+  "product": 0.9286,
+  "payment_method": 0.9911,
+  "amount_bdt": 1.0
+ },
+ "entity_prf": {
+  "order_id": {
+   "tp": 31,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "product": {
+   "tp": 13,
+   "fp": 6,
+   "fn": 7,
+   "precision": 0.6842,
+   "recall": 0.65,
+   "f1": 0.6667
+  },
+  "payment_method": {
+   "tp": 24,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.96,
+   "f1": 0.9796
+  },
+  "amount_bdt": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "entity_micro_f1": 0.9103,
+ "search_query_token_f1": 0.6575,
+ "search_query_leaks_entity": 0.0,
+ "by_language": {
+  "banglish": {
+   "n": 36,
+   "json_valid": 1.0,
+   "intent_ok": 0.8889,
+   "entities_ok": 0.8889,
+   "exact_match": 0.7778
+  },
+  "bn": {
+   "n": 38,
+   "json_valid": 1.0,
+   "intent_ok": 0.8684,
+   "entities_ok": 0.8684,
+   "exact_match": 0.7632
+  },
+  "en": {
+   "n": 38,
+   "json_valid": 1.0,
+   "intent_ok": 0.8421,
+   "entities_ok": 1.0,
+   "exact_match": 0.8421
+  }
+ },
+ "by_intent": {
+  "delivery_delay": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 1.0,
+   "exact_match": 0.8571
+  },
+  "general_support": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.6429,
+   "entities_ok": 1.0,
+   "exact_match": 0.6429
+  },
+  "order_cancellation": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 1.0,
+   "exact_match": 1.0
+  },
+  "order_status": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 1.0,
+   "exact_match": 0.8571
+  },
+  "payment_failure": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 1.0,
+   "exact_match": 0.8571
+  },
+  "product_inquiry": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 0.5714,
+   "exact_match": 0.5714
+  },
+  "refund_request": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 0.9286,
+   "exact_match": 0.7857
+  },
+  "return_exchange": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 0.8571,
+   "exact_match": 0.7857
+  }
+ },
+ "by_difficulty": {
+  "easy": {
+   "n": 28,
+   "json_valid": 1.0,
+   "intent_ok": 0.75,
+   "entities_ok": 0.9643,
+   "exact_match": 0.7143
+  },
+  "hard": {
+   "n": 30,
+   "json_valid": 1.0,
+   "intent_ok": 0.9,
+   "entities_ok": 0.8667,
+   "exact_match": 0.7667
+  },
+  "medium": {
+   "n": 54,
+   "json_valid": 1.0,
+   "intent_ok": 0.9074,
+   "entities_ok": 0.9259,
+   "exact_match": 0.8519
+  }
+ },
+ "by_case_type": {
+  "ambiguous": {
+   "n": 14,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 1.0,
+   "exact_match": 0.8571
+  },
+  "missing_info": {
+   "n": 8,
+   "json_valid": 1.0,
+   "intent_ok": 0.625,
+   "entities_ok": 1.0,
+   "exact_match": 0.625
+  },
+  "multi_intent": {
+   "n": 4,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 1.0,
+   "exact_match": 1.0
+  },
+  "noisy": {
+   "n": 8,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 0.875,
+   "exact_match": 0.875
+  },
+  "out_of_scope": {
+   "n": 4,
+   "json_valid": 1.0,
+   "intent_ok": 0.75,
+   "entities_ok": 0.5,
+   "exact_match": 0.25
+  },
+  "standard": {
+   "n": 74,
+   "json_valid": 1.0,
+   "intent_ok": 0.8784,
+   "entities_ok": 0.9189,
+   "exact_match": 0.8108
+  }
+ },
+ "top_intent_confusions": [
+  {
+   "gold": "general_support",
+   "pred": "product_inquiry",
+   "n": 3
+  },
+  {
+   "gold": "order_status",
+   "pred": "delivery_delay",
+   "n": 2
+  },
+  {
+   "gold": "delivery_delay",
+   "pred": "order_status",
+   "n": 2
+  },
+  {
+   "gold": "payment_failure",
+   "pred": "general_support",
+   "n": 2
+  },
+  {
+   "gold": "general_support",
+   "pred": "refund_request",
+   "n": 2
+  },
+  {
+   "gold": "refund_request",
+   "pred": "return_exchange",
+   "n": 1
+  },
+  {
+   "gold": "refund_request",
+   "pred": "general_support",
+   "n": 1
+  },
+  {
+   "gold": "return_exchange",
+   "pred": "product_inquiry",
+   "n": 1
+  }
+ ]
+}

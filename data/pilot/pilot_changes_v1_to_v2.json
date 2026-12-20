@@ -1,0 +1,218 @@
+[
+ {
+  "n": 6,
+  "id": "pilot-rsp-0006",
+  "why": "Contact-support sentence is conditional ('if it is past that time'), so no immediate handoff.",
+  "changed_fields": [
+   "needs_support",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 10,
+  "id": "pilot-rsp-0010",
+  "why": "8 calendar days, location unknown: not provably past 3-5 working days. Reply is already conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 13,
+  "id": "pilot-rsp-0013",
+  "why": "8 calendar days, location unknown: not provably past the window. Reply is already conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 14,
+  "id": "pilot-rsp-0014",
+  "why": "6 calendar days outside Dhaka can still be within 3-5 working days. Reply no longer implies the order is late.",
+  "changed_fields": [
+   "needs_support",
+   "reply",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 15,
+  "id": "pilot-rsp-0015",
+  "why": "3 calendar days in Dhaka is not provably late. Reply is already conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 16,
+  "id": "pilot-rsp-0016",
+  "why": "7 calendar days, location unknown: not provably past the window. Reply is already conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 20,
+  "id": "pilot-rsp-0020",
+  "why": "Refund time counts from when BazarBox receives the returned item, not from sending. Receipt is unconfirmed, so the support instruction is conditional.",
+  "changed_fields": [
+   "cites",
+   "gold",
+   "needs_support",
+   "reply",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 26,
+  "id": "pilot-rsp-0026",
+  "why": "'12 days since return' is calendar days since sending. Refund time counts working days from receipt, so the support instruction is conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 27,
+  "id": "pilot-rsp-0027",
+  "why": "Customer only says they want money back. Replaced the list of refund scenarios with one focused question.",
+  "changed_fields": [
+   "cites",
+   "reply",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 30,
+  "id": "pilot-rsp-0030",
+  "why": "No wording change. Flagged a KB gap: nothing says what to do for a wrong item reported after the 7-day window.",
+  "changed_fields": []
+ },
+ {
+  "n": 35,
+  "id": "pilot-rsp-0035",
+  "why": "Reply assumed all exchange conditions were met. The customer said they tried the item on, so 'unused' is unconfirmed.",
+  "changed_fields": [
+   "reply"
+  ]
+ },
+ {
+  "n": 36,
+  "id": "pilot-rsp-0036",
+  "why": "Reply implied a refund. Now: submit Return/Exchange within 7 days, support verifies the claim, no outcome promised.",
+  "changed_fields": [
+   "cites",
+   "reply"
+  ]
+ },
+ {
+  "n": 38,
+  "id": "pilot-rsp-0038",
+  "why": "8 calendar days is not provably past 3-5 working days. Support instruction made conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 42,
+  "id": "pilot-rsp-0042",
+  "why": "Message had two issues (money deducted, app crashing). Reply ignored the app problem and treated a calendar week as passed working days.",
+  "changed_fields": [
+   "cites",
+   "gold",
+   "reply"
+  ]
+ },
+ {
+  "n": 45,
+  "id": "pilot-rsp-0045",
+  "why": "6 calendar days is not provably past 3-5 working days. Reply is already conditional.",
+  "changed_fields": [
+   "needs_support",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 48,
+  "id": "pilot-rsp-0048",
+  "why": "Message had a secondary complaint (5 days, not arrived). Added the delivery-time policy so it is not silently ignored.",
+  "changed_fields": [
+   "cites",
+   "gold",
+   "reply"
+  ]
+ },
+ {
+  "n": 55,
+  "id": "pilot-rsp-0055",
+  "why": "Directing to the product page for a dynamic price is a supported answer (KB-36), not an abstain.",
+  "changed_fields": [
+   "reply_type"
+  ]
+ },
+ {
+  "n": 57,
+  "id": "pilot-rsp-0057",
+  "why": "Directing to the product page for live stock is a supported answer (KB-35), not an abstain.",
+  "changed_fields": [
+   "reply_type"
+  ]
+ },
+ {
+  "n": 58,
+  "id": "pilot-rsp-0058",
+  "why": "Reply assumed this specific product counts as electronics and is covered. Now hedged and points to product details.",
+  "changed_fields": [
+   "cites",
+   "gold",
+   "reply"
+  ]
+ },
+ {
+  "n": 60,
+  "id": "pilot-rsp-0060",
+  "why": "Directing to the product page for live stock is a supported answer (KB-35), not an abstain.",
+  "changed_fields": [
+   "reply_type"
+  ]
+ },
+ {
+  "n": 62,
+  "id": "pilot-rsp-0062",
+  "why": "Reply assumed this specific product is covered. Now hedged and points to product details.",
+  "changed_fields": [
+   "cites",
+   "gold",
+   "reply"
+  ]
+ },
+ {
+  "n": 63,
+  "id": "pilot-rsp-0063",
+  "why": "Reply did not claim colour availability is on the product page (KB does not say so). Dynamic stock/price pointers are a supported answer, not an abstain.",
+  "changed_fields": [
+   "reply",
+   "reply_type"
+  ]
+ },
+ {
+  "n": 66,
+  "id": "pilot-rsp-0066",
+  "why": "Reply claimed a verification policy for unauthorized orders that the KB does not state. Now says no specific guidance exists, escalates, and flags the KB gap.",
+  "changed_fields": [
+   "reply"
+  ]
+ },
+ {
+  "n": 72,
+  "id": "pilot-rsp-0072",
+  "why": "No wording change. Flagged a KB gap: no hotline number or support hours in the KB.",
+  "changed_fields": []
+ }
+]

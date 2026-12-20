@@ -1,0 +1,136 @@
+"""Builds the Markdown quality reports for pilot v2 and the full dataset v1.
+
+Run from the project root after gen_full_dataset.py:   python3 scripts/make_report.py
+"""
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import validate_dataset as V
+
+ROOT = Path(__file__).resolve().parent.parent
+KB = V.load_kb()
+LANGS = ["bn", "en", "banglish"]
+RT = ["answer", "answer_with_handoff", "clarify", "abstain"]
+
+
+def issue_summary(issues):
+    errs = [i for i in issues if i[0] == "error"]
+    warns = [i for i in issues if i[0] == "warning"]
+    return errs, warns, Counter(i[2] for i in errs), Counter(i[2] for i in warns)
+
+
+def dist_section(ext, rsp, name):
+    s = V.stats(ext, rsp, KB)
+    out = [f"### {name} ({s['n']} records)", ""]
+    rows = [(i, {l: s["intent_lang"].get((i, l), 0) for l in LANGS}) for i in V.INTENTS]
+    out += ["**Intent x language**", "", V.md_table(rows, LANGS, "intent"), ""]
+    rt = Counter()
+    rt_rows = []
+    for i in V.INTENTS:
+        c = Counter(r["meta"]["reply_type"] for e, r in zip(ext, rsp) if e["label"]["intent"] == i)
+        rt_rows.append((i, c))
+    out += ["**Reply type by intent**", "", V.md_table(rt_rows, RT, "intent"), ""]
+    out += ["**Difficulty:** " + ", ".join(f"{k} {v}" for k, v in sorted(s["by_diff"].items())),
+            "", "**Case type:** " + ", ".join(f"{k} {v}" for k, v in sorted(s["by_case"].items())),
+            "", "**Style tags:** " + ", ".join(f"{k} {v}" for k, v in sorted(s["tags"].items())),
+            "", f"**needs_support true:** {sum(s['support'].values())} ({', '.join(f'{k} {v}' for k, v in sorted(s['support'].items()))})",
+            "", f"**Records with at least one entity:** {s['with_entity']}; **with a distractor chunk:** {s['distractor']}",
+            "", f"**Distinct messages:** {s['distinct_msgs']} / {s['n']}; **distinct replies:** {s['distinct_replies']}",
+            "", f"**KB chunks never used as gold:** {', '.join(s['kb_unused']) or 'none'}", ""]
+    return out, s
+
+
+def pilot_report():
+    ext = V.load_jsonl(ROOT / "data/pilot/pilot_extraction_v2.jsonl")
+    rsp = V.load_jsonl(ROOT / "data/pilot/pilot_response_v2.jsonl")
+    changes = json.load(open(ROOT / "data/pilot/pilot_changes_v1_to_v2.json", encoding="utf-8"))
+    issues = V.validate(ext, rsp, KB)
+    errs, warns, ec, wc = issue_summary(issues)
+    L = ["# Pilot quality report v2", "",
+         "Corrected 72-example pilot. The v1 files are untouched. Spec: `docs/generation_spec_v2.md`. "
+         "All records are `review_status: unreviewed`.", "",
+         "## Validation", "",
+         f"- Records: {len(ext)} extraction, {len(rsp)} response. JSONL parses, schema checked.",
+         f"- Errors: {len(errs)}. Warnings: {len(warns)}.",
+         f"- Cited KB ids exist, context text equals KB text, cites subset of gold: checked, 0 errors.",
+         "- Language/script consistency, entity grounding, numeric/range support from cited chunks, guarantee wording, "
+         "invented-procedure wording, metadata invariants: checked.", ""]
+    dup = V.near_duplicates(ext)
+    L += [f"- Near-duplicate messages (>= 0.85): {len(dup)}", ""]
+    L += ["**Honest limit:** the automatic checks passed v1 with 0 errors too, so they cannot find the semantic flaws "
+          "a reviewer found. The v2 correctness rests on a manual audit of all 72 records (below) plus these checks. "
+          "Naturalness of Bangla/Banglish is not machine-checkable.", ""]
+    L += [f"## Changes v1 -> v2 ({len(changes)} records changed)", "",
+          "| record | changed fields | why |", "|---|---|---|"]
+    for c in changes:
+        L.append(f"| {c['id']} | {', '.join(c['changed_fields'])} | {c['why']} |")
+    L.append("")
+    d, _ = dist_section(ext, rsp, "Pilot v2 distribution")
+    L += ["## Distribution", ""] + d
+    L += ["## Knowledge-base gaps found", "",
+          "- Account security / unauthorised orders: no KB procedure (replies escalate and say so).",
+          "- Wrong item reported after the 7-day window: KB silent.",
+          "- Hotline / support hours: KB has no phone number or hours.",
+          "- App problems (crash): no troubleshooting steps; only the Help section contact route.",
+          "- Colour/variant availability and product recommendations: not in the KB.",
+          "",
+          "## Needs human review", "",
+          "- Bangla/Banglish naturalness. All 10 handoff records. All `kb_gap` records.", ""]
+    (ROOT / "data/pilot/pilot_quality_report_v2.md").write_text("\n".join(L), encoding="utf-8")
+    return len(ext), len(errs), len(warns)
+
+
+def full_report():
+    D = ROOT / "data/full"
+    data = {}
+    for sp in ("train", "test"):
+        data[sp] = (V.load_jsonl(D / f"{sp}_extraction_v1.jsonl"), V.load_jsonl(D / f"{sp}_response_v1.jsonl"))
+    L = ["# Full dataset quality report v1", "",
+         "Generated by `scripts/gen_full_dataset.py` (spec v2, template-compositional, KB-grounded). "
+         "All records are `review_status: unreviewed`.", "",
+         "## Validation (shared validator, whole files)", "",
+         "| file set | records | errors | warnings |", "|---|---|---|---|"]
+    all_ids = []
+    total_err = 0
+    for sp in ("train", "test"):
+        e, r = data[sp]
+        issues = V.validate(e, r, KB)
+        errs, warns, ec, wc = issue_summary(issues)
+        total_err += len(errs)
+        L.append(f"| {sp} | {len(e)} | {len(errs)} {dict(ec) if ec else ''} | {len(warns)} {dict(wc) if wc else ''} |")
+        all_ids += [x["id"] for x in e] + [x["id"] for x in r]
+    L += ["", f"- Duplicate ids across all files: {len(all_ids) - len(set(all_ids))}"]
+    for sp in ("train", "test"):
+        e, r = data[sp]
+        link_bad = sum(1 for a, b in zip(e, r) if b["extraction_id"] != a["id"] or a["message"] != b["input"]["message"])
+        L.append(f"- {sp}: extraction/response link or message mismatches: {link_bad}")
+        L.append(f"- {sp}: near-duplicate message pairs inside the split (>= 0.85): {len(V.near_duplicates(e))}")
+    leak = V.near_duplicates(data["train"][0], data["test"][0])
+    exact = {x["message"].lower() for x in data["train"][0]} & {x["message"].lower() for x in data["test"][0]}
+    L += [f"- Train/test near-duplicate pairs (>= 0.85): {len(leak)}; exact overlaps: {len(exact)}", ""]
+    for sp in ("train", "test"):
+        d, _ = dist_section(*data[sp], f"{sp}")
+        L += [f"## Distribution: {sp}", ""] + d
+    rej = V.load_jsonl(D / "rejected_candidates.jsonl") if (D / "rejected_candidates.jsonl").stat().st_size else []
+    L += ["## Rejected candidates", "",
+          f"{len(rej)} candidates rejected during generation and kept in `rejected_candidates.jsonl` "
+          f"({dict(Counter(x['reason'] for x in rej))}). Per-batch counts are in `generation_log.md`.", ""]
+    L += ["## Known limits", "",
+          "- Template-compositional data: messages are hand-written phrasings recombined with pools (cities, products, "
+          "openers, noise); replies are assembled from KB-tied sentences. It is a controlled scaffold, less varied than "
+          "real customer text, and models can overfit to the phrasings.",
+          "- Size is 672 train + 168 test (originally planned ~1,200/160): chosen for diversity over volume; "
+          "more volume would only repeat the same scenarios.",
+          "- Test uses a held-out phrasing per scenario and a separate third of each pool, but the same 56 scenarios, "
+          "so it measures generalisation to new wording, not to new situations.",
+          "- Bangla/Banglish naturalness and the `kb_gap` replies need human review.", ""]
+    (D / "full_quality_report_v1.md").write_text("\n".join(L), encoding="utf-8")
+    return total_err, len(leak), len(exact)
+
+
+if __name__ == "__main__":
+    print("pilot v2 (records, errors, warnings):", pilot_report())
+    print("full (errors, leak pairs, exact overlaps):", full_report())

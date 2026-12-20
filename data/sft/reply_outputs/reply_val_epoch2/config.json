@@ -1,0 +1,14 @@
+{
+ "run_name": "reply_val_epoch2",
+ "adapter": "/kaggle/working/bhashaops/data/adapters/reply_lora_v1/adapter_epoch2",
+ "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "runtime": {
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "torch": "2.11.0+cu130",
+  "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "transformers": "5.27.1"
+ },
+ "prompt_version": "prompt_v1",
+ "n": 112
+}

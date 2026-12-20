@@ -1,0 +1,9 @@
+{
+ "validation_strict_pass_by_epoch": {
+  "1": 0.5268,
+  "2": 0.6429,
+  "3": 0.6161
+ },
+ "chosen_epoch": 2,
+ "rule": "highest validation strict_pass, ties to the earlier epoch"
+}

@@ -1,0 +1,57 @@
+[
+  {"id": "KB-01", "category": "company_scope", "title": "About BazarBox", "text": "BazarBox is an online marketplace in Bangladesh selling electronics accessories, fashion, home & kitchen, and beauty products."},
+  {"id": "KB-02", "category": "company_scope", "title": "What the assistant can do", "text": "The BazarBox virtual assistant explains policies and procedures. It cannot view or change orders, verify payments, or process cancellations, returns, or refunds."},
+  {"id": "KB-03", "category": "company_scope", "title": "Cases handled by the support team", "text": "Cases that need verification, such as payments deducted without an order, damaged or wrong items, and disputes, are passed to the BazarBox support team."},
+
+  {"id": "KB-04", "category": "delivery", "title": "Delivery time inside Dhaka", "text": "Orders delivered inside Dhaka usually arrive within 1-2 working days."},
+  {"id": "KB-05", "category": "delivery", "title": "Delivery time outside Dhaka", "text": "Orders delivered outside Dhaka usually arrive within 3-5 working days."},
+  {"id": "KB-06", "category": "delivery", "title": "Late delivery", "text": "If your order has not arrived within the standard delivery time, please contact the support team and share your order ID so they can look into it."},
+  {"id": "KB-07", "category": "delivery", "title": "Cash on Delivery", "text": "With Cash on Delivery (COD), you pay in cash when the order is delivered to you."},
+
+  {"id": "KB-08", "category": "tracking", "title": "How to track an order", "text": "To track an order, open My Orders, select the order, and click Track Order to see its current status."},
+  {"id": "KB-09", "category": "tracking", "title": "Order ID format", "text": "Every order has an order ID that starts with BB followed by 8 digits, for example BB10482931. You can find it in My Orders."},
+  {"id": "KB-10", "category": "tracking", "title": "Orders within delivery time", "text": "An order that is still within the standard delivery time (1-2 working days in Dhaka, 3-5 working days outside Dhaka) is considered on schedule."},
+
+  {"id": "KB-11", "category": "payments", "title": "Accepted payment methods", "text": "BazarBox accepts bKash, Nagad, cards, and Cash on Delivery."},
+  {"id": "KB-12", "category": "payments", "title": "Payment failed at checkout", "text": "If a payment fails at checkout, you can try again or choose a different payment method."},
+  {"id": "KB-13", "category": "payments", "title": "Money deducted but no order", "text": "If money was deducted but no order was created, the amount is automatically reversed within 3-5 working days."},
+  {"id": "KB-14", "category": "payments", "title": "Reversal not received", "text": "If money deducted without an order has not been returned after 3-5 working days, contact the support team with your transaction ID so they can verify the payment."},
+  {"id": "KB-15", "category": "payments", "title": "Charged twice", "text": "If you were charged twice for one order, the support team needs to verify the payments. Please keep the transaction IDs of both payments ready."},
+  {"id": "KB-16", "category": "payments", "title": "Transaction ID", "text": "bKash and Nagad give a transaction ID for every payment. Keep it safe, because the support team may ask for it when verifying a payment."},
+
+  {"id": "KB-17", "category": "cancellation", "title": "Cancellation before shipping", "text": "You can cancel an order for free before it has been shipped."},
+  {"id": "KB-18", "category": "cancellation", "title": "How to cancel an order", "text": "To cancel an order, go to My Orders, select the order, and click Cancel."},
+  {"id": "KB-19", "category": "cancellation", "title": "Cancellation after shipping", "text": "An order that has already been shipped cannot be cancelled. Once it is delivered, you can return it within 7 days instead."},
+
+  {"id": "KB-20", "category": "returns_exchanges", "title": "Return and exchange window", "text": "You can request a return or exchange within 7 days after delivery."},
+  {"id": "KB-21", "category": "returns_exchanges", "title": "Item condition for returns", "text": "Returned or exchanged items must be unused and have their tags and original packaging."},
+  {"id": "KB-22", "category": "returns_exchanges", "title": "How to request a return or exchange", "text": "To request a return or exchange, go to My Orders, select the order, and click Return/Exchange."},
+  {"id": "KB-23", "category": "returns_exchanges", "title": "Size does not fit", "text": "If an item does not fit, you can request an exchange within the 7-day window using Return/Exchange."},
+  {"id": "KB-24", "category": "returns_exchanges", "title": "Damaged item received", "text": "If you received a damaged item, request Return/Exchange within 7 days of delivery. The support team verifies damaged item claims."},
+  {"id": "KB-25", "category": "returns_exchanges", "title": "Wrong item or wrong variant received", "text": "If you received a completely different product, or the wrong color, size, or model, request Return/Exchange within 7 days of delivery. The support team verifies these claims."},
+  {"id": "KB-26", "category": "returns_exchanges", "title": "Item not as described", "text": "If an item is not as described on the product page, request Return/Exchange within 7 days of delivery."},
+  {"id": "KB-27", "category": "returns_exchanges", "title": "Return because of change of mind", "text": "Returns because you changed your mind follow the same rules: within 7 days of delivery, and the item must be unused with tags and packaging."},
+  {"id": "KB-28", "category": "returns_exchanges", "title": "Return window has passed", "text": "Return or exchange requests made after the 7-day window do not qualify under the standard return policy."},
+
+  {"id": "KB-29", "category": "refunds", "title": "When refunds are issued", "text": "Refunds for returned items are issued after BazarBox has received the returned item."},
+  {"id": "KB-30", "category": "refunds", "title": "Refund time for bKash and Nagad", "text": "For bKash and Nagad payments, refunds are issued within 3-5 working days after the returned item is received."},
+  {"id": "KB-31", "category": "refunds", "title": "Refund time for card payments", "text": "For card payments, refunds are issued within 7-10 working days after the returned item is received."},
+  {"id": "KB-32", "category": "refunds", "title": "Refund time depends on payment method", "text": "The time a refund takes depends on the payment method used for the order: 3-5 working days for bKash and Nagad, 7-10 working days for cards."},
+  {"id": "KB-33", "category": "refunds", "title": "Refund not received on time", "text": "If you have not received your refund after the stated time, contact the support team with your order ID. The assistant cannot check refund status."},
+
+  {"id": "KB-34", "category": "products_warranty", "title": "Electronics warranty", "text": "Electronics products come with a 6-month seller warranty."},
+  {"id": "KB-35", "category": "products_warranty", "title": "Stock availability", "text": "Live stock availability is shown on each product's page. The assistant cannot check stock."},
+  {"id": "KB-36", "category": "products_warranty", "title": "Product details", "text": "Product specifications, price, and details are listed on each product's page."},
+
+  {"id": "KB-37", "category": "refunds", "title": "Refund after cancelling a prepaid order", "text": "If you cancel a prepaid order before it is shipped, the amount is refunded to the original payment method. For bKash and Nagad it takes 3-5 working days, and for cards it takes 7-10 working days."},
+  {"id": "KB-38", "category": "refunds", "title": "Cancelling a Cash on Delivery order", "text": "Cash on Delivery orders are paid in cash at delivery, so nothing is charged in advance. If you cancel a COD order before it is shipped, there is no payment to refund."},
+  {"id": "KB-39", "category": "refunds", "title": "Refund for a returned Cash on Delivery order", "text": "If you return a Cash on Delivery order after delivery, the support team arranges the refund and tells you how it will be paid, because no online payment was made."},
+
+  {"id": "KB-40", "category": "payments", "title": "No online payment for Cash on Delivery", "text": "Cash on Delivery orders have no online payment step, so a payment cannot fail at checkout for a COD order. You pay in cash when the order arrives."},
+
+  {"id": "KB-41", "category": "delivery", "title": "How working days are counted", "text": "Delivery and refund times are counted in working days. Weekends and public holidays are not counted."},
+
+  {"id": "KB-42", "category": "general_support", "title": "How to contact the support team", "text": "You can contact the BazarBox support team through the Help section of the BazarBox app or website. Please keep your order ID ready."},
+  {"id": "KB-43", "category": "general_support", "title": "Login or password problems", "text": "If you cannot log in to your account, use the Forgot Password option on the login page to reset your password."},
+  {"id": "KB-44", "category": "general_support", "title": "Using coupon codes", "text": "Coupon codes are entered at checkout. A coupon works only if it has not expired and your order meets its conditions."}
+]

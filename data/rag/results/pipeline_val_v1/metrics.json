@@ -1,0 +1,97 @@
+{
+ "set": "val",
+ "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "results": {
+  "dense k5 +rule / oracle": {
+   "recall_gold": 0.7257,
+   "all_gold_present": 0.4821,
+   "recall_cites": 0.7403,
+   "all_cites_present": 0.5185,
+   "precision": 0.3265,
+   "chunks": 5.5982,
+   "tokens": 209.3125,
+   "lang:bn:all_gold_present": 0.4474,
+   "lang:en:all_gold_present": 0.6316,
+   "lang:banglish:all_gold_present": 0.3611,
+   "n": 112
+  },
+  "dense k8 +rule / oracle": {
+   "recall_gold": 0.8006,
+   "all_gold_present": 0.5893,
+   "recall_cites": 0.8179,
+   "all_cites_present": 0.6296,
+   "precision": 0.2336,
+   "chunks": 8.7768,
+   "tokens": 333.3482,
+   "lang:bn:all_gold_present": 0.5526,
+   "lang:en:all_gold_present": 0.6842,
+   "lang:banglish:all_gold_present": 0.5278,
+   "n": 112
+  },
+  "intent-pool + dense k5 +rule / oracle": {
+   "recall_gold": 0.9018,
+   "all_gold_present": 0.7411,
+   "recall_cites": 0.9228,
+   "all_cites_present": 0.787,
+   "precision": 0.4301,
+   "chunks": 5.2857,
+   "tokens": 192.6607,
+   "lang:bn:all_gold_present": 0.7632,
+   "lang:en:all_gold_present": 0.7632,
+   "lang:banglish:all_gold_present": 0.6944,
+   "n": 112
+  },
+  "intent-pool all (no k cut) / oracle": {
+   "recall_gold": 1.0,
+   "all_gold_present": 1.0,
+   "recall_cites": 1.0,
+   "all_cites_present": 1.0,
+   "precision": 0.3514,
+   "chunks": 7.875,
+   "tokens": 286.5,
+   "lang:bn:all_gold_present": 1.0,
+   "lang:en:all_gold_present": 1.0,
+   "lang:banglish:all_gold_present": 1.0,
+   "n": 112
+  },
+  "dense k5 +rule / message-only": {
+   "recall_gold": 0.4307,
+   "all_gold_present": 0.2143,
+   "recall_cites": 0.4373,
+   "all_cites_present": 0.2222,
+   "precision": 0.1952,
+   "chunks": 5.5268,
+   "tokens": 202.2679,
+   "lang:bn:all_gold_present": 0.0263,
+   "lang:en:all_gold_present": 0.4474,
+   "lang:banglish:all_gold_present": 0.1667,
+   "n": 112
+  },
+  "dense k8 +rule / message-only": {
+   "recall_gold": 0.5134,
+   "all_gold_present": 0.2946,
+   "recall_cites": 0.5278,
+   "all_cites_present": 0.3148,
+   "precision": 0.1545,
+   "chunks": 8.6786,
+   "tokens": 321.1071,
+   "lang:bn:all_gold_present": 0.0263,
+   "lang:en:all_gold_present": 0.6053,
+   "lang:banglish:all_gold_present": 0.25,
+   "n": 112
+  },
+  "whole KB (44 chunks)": {
+   "recall_gold": 1.0,
+   "all_gold_present": 1.0,
+   "recall_cites": 1.0,
+   "all_cites_present": 1.0,
+   "precision": 0.0597,
+   "chunks": 44.0,
+   "tokens": 1609.0,
+   "lang:bn:all_gold_present": 1.0,
+   "lang:en:all_gold_present": 1.0,
+   "lang:banglish:all_gold_present": 1.0,
+   "n": 112
+  }
+ }
+}

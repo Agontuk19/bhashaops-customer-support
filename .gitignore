@@ -1,0 +1,22 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# editor / tool runtime (not part of the project)
+.github/modernize/
+.vscode/
+.idea/
+
+# generated archives (rebuild with scripts/make_kaggle_package.py or by rerunning on Kaggle)
+*.zip
+extractor_results*/
+reply_results*/
+*.bak*
+
+# logs and scratch
+*.log
+nohup.out

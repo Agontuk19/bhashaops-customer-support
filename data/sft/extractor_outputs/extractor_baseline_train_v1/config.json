@@ -1,0 +1,17 @@
+{
+  "run_name": "extractor_baseline_train_v1",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "prompt_version": "prompt_v1",
+  "decoding": "greedy",
+  "n_records": 672,
+  "source": "data/full/train_extraction_v1.jsonl (messages only)",
+  "source_sha256": "1e99f164376f45e8670bae1a76f5d93c39fa71df00c0918843aaa7027258602f",
+  "runtime": {
+    "device": "mps",
+    "dtype": "torch.float16",
+    "torch": "2.16.0",
+    "model_commit": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "transformers": "5.27.1"
+  }
+}

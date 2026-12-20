@@ -1,0 +1,9 @@
+{
+ "validation_exact_match_by_epoch": {
+  "1": 0.7946,
+  "2": 0.7679,
+  "3": 0.7768
+ },
+ "chosen_epoch": 1,
+ "rule": "highest validation exact match, ties to the earlier epoch"
+}

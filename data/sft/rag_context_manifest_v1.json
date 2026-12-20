@@ -1,0 +1,18 @@
+{
+ "context_version": "rag_ctx_v1",
+ "extractor_run": "extractor_oof_v1",
+ "retriever": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "query_mode": "message + predicted search_query",
+ "ordering": "embedding similarity",
+ "intent_pools": {
+  "file": "data/rag/intent_pools_v1.json",
+  "sha256": "d01840c939600ef266f3ec2dbb525c70eefb319dd45642e5d7474c0a3a42b40b",
+  "built_from": "train split only (560 records); validation and test never used"
+ },
+ "counts": {
+  "train": 560,
+  "val": 112,
+  "train_covered": 530,
+  "misses_file": 47
+ }
+}

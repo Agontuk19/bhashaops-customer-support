@@ -1,0 +1,252 @@
+{
+ "n": 168,
+ "json_valid": 1.0,
+ "schema_valid": 0.9821,
+ "language_ok": 0.994,
+ "intent_ok": 0.8274,
+ "entities_ok": 0.9643,
+ "exact_match": 0.8036,
+ "exact_match_ci95": [
+  0.7381,
+  0.8631
+ ],
+ "intent_ok_ci95": [
+  0.7679,
+  0.881
+ ],
+ "intent_macro_f1": 0.8317,
+ "language_macro_f1": 0.994,
+ "entity_accuracy": {
+  "order_id": 1.0,
+  "product": 0.9643,
+  "payment_method": 1.0,
+  "amount_bdt": 1.0
+ },
+ "entity_prf": {
+  "order_id": {
+   "tp": 43,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "product": {
+   "tp": 29,
+   "fp": 3,
+   "fn": 3,
+   "precision": 0.9062,
+   "recall": 0.9062,
+   "f1": 0.9062
+  },
+  "payment_method": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "amount_bdt": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "entity_micro_f1": 0.9739,
+ "search_query_token_f1": 0.6166,
+ "search_query_leaks_entity": 0.0,
+ "by_language": {
+  "banglish": {
+   "n": 56,
+   "json_valid": 1.0,
+   "intent_ok": 0.75,
+   "entities_ok": 0.9107,
+   "exact_match": 0.6964
+  },
+  "bn": {
+   "n": 56,
+   "json_valid": 1.0,
+   "intent_ok": 0.8571,
+   "entities_ok": 0.9821,
+   "exact_match": 0.8393
+  },
+  "en": {
+   "n": 56,
+   "json_valid": 1.0,
+   "intent_ok": 0.875,
+   "entities_ok": 1.0,
+   "exact_match": 0.875
+  }
+ },
+ "by_intent": {
+  "delivery_delay": {
+   "n": 20,
+   "json_valid": 1.0,
+   "intent_ok": 0.85,
+   "entities_ok": 1.0,
+   "exact_match": 0.85
+  },
+  "general_support": {
+   "n": 22,
+   "json_valid": 1.0,
+   "intent_ok": 0.6364,
+   "entities_ok": 0.9091,
+   "exact_match": 0.6364
+  },
+  "order_cancellation": {
+   "n": 22,
+   "json_valid": 1.0,
+   "intent_ok": 0.9091,
+   "entities_ok": 1.0,
+   "exact_match": 0.9091
+  },
+  "order_status": {
+   "n": 20,
+   "json_valid": 1.0,
+   "intent_ok": 0.9,
+   "entities_ok": 1.0,
+   "exact_match": 0.9
+  },
+  "payment_failure": {
+   "n": 20,
+   "json_valid": 1.0,
+   "intent_ok": 0.7,
+   "entities_ok": 1.0,
+   "exact_match": 0.7
+  },
+  "product_inquiry": {
+   "n": 22,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 0.9091,
+   "exact_match": 0.9091
+  },
+  "refund_request": {
+   "n": 20,
+   "json_valid": 1.0,
+   "intent_ok": 0.75,
+   "entities_ok": 0.95,
+   "exact_match": 0.7
+  },
+  "return_exchange": {
+   "n": 22,
+   "json_valid": 1.0,
+   "intent_ok": 0.8636,
+   "entities_ok": 0.9545,
+   "exact_match": 0.8182
+  }
+ },
+ "by_difficulty": {
+  "easy": {
+   "n": 44,
+   "json_valid": 1.0,
+   "intent_ok": 0.7273,
+   "entities_ok": 0.9318,
+   "exact_match": 0.7045
+  },
+  "hard": {
+   "n": 48,
+   "json_valid": 1.0,
+   "intent_ok": 0.8333,
+   "entities_ok": 1.0,
+   "exact_match": 0.8333
+  },
+  "medium": {
+   "n": 76,
+   "json_valid": 1.0,
+   "intent_ok": 0.8816,
+   "entities_ok": 0.9605,
+   "exact_match": 0.8421
+  }
+ },
+ "by_case_type": {
+  "ambiguous": {
+   "n": 20,
+   "json_valid": 1.0,
+   "intent_ok": 0.7,
+   "entities_ok": 1.0,
+   "exact_match": 0.7
+  },
+  "missing_info": {
+   "n": 12,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 1.0,
+   "exact_match": 0.9167
+  },
+  "multi_intent": {
+   "n": 6,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 1.0,
+   "exact_match": 1.0
+  },
+  "noisy": {
+   "n": 16,
+   "json_valid": 1.0,
+   "intent_ok": 0.75,
+   "entities_ok": 1.0,
+   "exact_match": 0.75
+  },
+  "out_of_scope": {
+   "n": 4,
+   "json_valid": 1.0,
+   "intent_ok": 1.0,
+   "entities_ok": 1.0,
+   "exact_match": 1.0
+  },
+  "standard": {
+   "n": 110,
+   "json_valid": 1.0,
+   "intent_ok": 0.8273,
+   "entities_ok": 0.9455,
+   "exact_match": 0.8
+  }
+ },
+ "top_intent_confusions": [
+  {
+   "gold": "payment_failure",
+   "pred": "refund_request",
+   "n": 6
+  },
+  {
+   "gold": "general_support",
+   "pred": "product_inquiry",
+   "n": 5
+  },
+  {
+   "gold": "refund_request",
+   "pred": "return_exchange",
+   "n": 4
+  },
+  {
+   "gold": "delivery_delay",
+   "pred": "order_status",
+   "n": 3
+  },
+  {
+   "gold": "return_exchange",
+   "pred": "product_inquiry",
+   "n": 3
+  },
+  {
+   "gold": "order_status",
+   "pred": "delivery_delay",
+   "n": 2
+  },
+  {
+   "gold": "order_cancellation",
+   "pred": "refund_request",
+   "n": 2
+  },
+  {
+   "gold": "general_support",
+   "pred": "INVALID",
+   "n": 2
+  }
+ ]
+}

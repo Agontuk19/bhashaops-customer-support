@@ -1,0 +1,188 @@
+{
+ "response": {
+  "n": 168,
+  "clean": 0.8095,
+  "behaviour_ok": 0.8274,
+  "strict_pass": 0.7083,
+  "exact_match": 0.1548,
+  "strict_pass_ci95": [
+   0.6429,
+   0.7738
+  ],
+  "clean_ci95": [
+   0.744,
+   0.869
+  ],
+  "rule_violation_rate": {
+   "clarify": 0.0357,
+   "empty": 0.0,
+   "guarantee": 0.0,
+   "invented_number": 0.0,
+   "invented_procedure": 0.0,
+   "language": 0.0179,
+   "multi_issue": 0.0119,
+   "reply_id": 0.0179,
+   "unsupported_number": 0.1429,
+   "unsupported_range": 0.119,
+   "working_days": 0.0
+  },
+  "token_f1_vs_gold": 0.6196,
+  "rouge_l_vs_gold": 0.585,
+  "fact_recall_numbers": {
+   "n": 98,
+   "mean": 0.783
+  },
+  "distractor_number_leak_rate": {
+   "n": 48,
+   "rate": 0.0625
+  },
+  "length_ratio_vs_gold": 1.21,
+  "behaviour_by_gold_reply_type": {
+   "abstain": {
+    "n": 6,
+    "behaviour_ok": 0.8333,
+    "clean": 1.0,
+    "strict_pass": 0.8333
+   },
+   "answer": {
+    "n": 122,
+    "behaviour_ok": 0.8689,
+    "clean": 0.8852,
+    "strict_pass": 0.7787
+   },
+   "answer_with_handoff": {
+    "n": 34,
+    "behaviour_ok": 0.8235,
+    "clean": 0.6471,
+    "strict_pass": 0.5588
+   },
+   "clarify": {
+    "n": 6,
+    "behaviour_ok": 0.0,
+    "clean": 0.0,
+    "strict_pass": 0.0
+   }
+  },
+  "support_mention_rate_on_handoff_gold": 0.8235,
+  "support_mention_rate_on_non_handoff_gold": 0.2687,
+  "by_language": {
+   "banglish": {
+    "n": 56,
+    "clean": 0.7321,
+    "behaviour_ok": 0.8036,
+    "strict_pass": 0.5893,
+    "token_f1": 0.5996
+   },
+   "bn": {
+    "n": 56,
+    "clean": 0.7857,
+    "behaviour_ok": 0.7857,
+    "strict_pass": 0.6786,
+    "token_f1": 0.5303
+   },
+   "en": {
+    "n": 56,
+    "clean": 0.9107,
+    "behaviour_ok": 0.8929,
+    "strict_pass": 0.8571,
+    "token_f1": 0.7288
+   }
+  },
+  "by_intent": {
+   "delivery_delay": {
+    "n": 21,
+    "clean": 0.7619,
+    "behaviour_ok": 1.0,
+    "strict_pass": 0.7619,
+    "token_f1": 0.7664
+   },
+   "general_support": {
+    "n": 21,
+    "clean": 1.0,
+    "behaviour_ok": 0.8095,
+    "strict_pass": 0.8095,
+    "token_f1": 0.5609
+   },
+   "order_cancellation": {
+    "n": 21,
+    "clean": 0.8571,
+    "behaviour_ok": 0.6667,
+    "strict_pass": 0.5714,
+    "token_f1": 0.6891
+   },
+   "order_status": {
+    "n": 21,
+    "clean": 0.7619,
+    "behaviour_ok": 0.8571,
+    "strict_pass": 0.6667,
+    "token_f1": 0.6684
+   },
+   "payment_failure": {
+    "n": 21,
+    "clean": 0.619,
+    "behaviour_ok": 0.7619,
+    "strict_pass": 0.5714,
+    "token_f1": 0.4918
+   },
+   "product_inquiry": {
+    "n": 21,
+    "clean": 1.0,
+    "behaviour_ok": 1.0,
+    "strict_pass": 1.0,
+    "token_f1": 0.6717
+   },
+   "refund_request": {
+    "n": 21,
+    "clean": 0.5714,
+    "behaviour_ok": 0.6667,
+    "strict_pass": 0.5238,
+    "token_f1": 0.5793
+   },
+   "return_exchange": {
+    "n": 21,
+    "clean": 0.9048,
+    "behaviour_ok": 0.8571,
+    "strict_pass": 0.7619,
+    "token_f1": 0.5289
+   }
+  },
+  "by_difficulty": {
+   "easy": {
+    "n": 42,
+    "clean": 0.8333,
+    "behaviour_ok": 0.9524,
+    "strict_pass": 0.7857,
+    "token_f1": 0.6138
+   },
+   "hard": {
+    "n": 45,
+    "clean": 0.8667,
+    "behaviour_ok": 0.7333,
+    "strict_pass": 0.6222,
+    "token_f1": 0.5945
+   },
+   "medium": {
+    "n": 81,
+    "clean": 0.7654,
+    "behaviour_ok": 0.8148,
+    "strict_pass": 0.716,
+    "token_f1": 0.6365
+   }
+  }
+ },
+ "retrieval": {
+  "cites_covered": 0.9464285714285714,
+  "intent_correct": 0.8869047619047619,
+  "whole_kb_fallback": 1
+ },
+ "by_context_coverage": {
+  "context_covers_cites": {
+   "n": 159,
+   "strict_pass": 0.7296
+  },
+  "context_missing_cites": {
+   "n": 9,
+   "strict_pass": 0.3333
+  }
+ }
+}
